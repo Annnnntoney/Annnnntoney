@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="./Antoney_LOGO.png" alt="Antoney Chuang — Data | AI | Engineering" width="720">
+<img src="./assets/logo.png" alt="Antoney Chuang — Data | AI | Engineering" width="640">
+
+<img src="./assets/avatar.png" alt="Antoney Chuang" width="140">
 
 <h2><samp>Hello! I am <b>Antoney Chuang</b></samp></h2>
 
@@ -14,9 +16,21 @@
 <p>
   <a href="mailto:antoney0405@gmail.com"><img src="https://img.shields.io/badge/-Email-0A0E14?style=for-the-badge&logo=gmail&logoColor=2AA8B0" alt="Email"></a>
   <a href="https://www.linkedin.com/in/chung-ling-chuang"><img src="https://img.shields.io/badge/-LinkedIn-0A0E14?style=for-the-badge&logo=linkedin&logoColor=2AA8B0" alt="LinkedIn"></a>
+  <a href="https://antoney-portfolio.vercel.app/"><img src="https://img.shields.io/badge/-Portfolio-0A0E14?style=for-the-badge&logo=vercel&logoColor=2AA8B0" alt="Portfolio"></a>
 </p>
 
 <p><samp><sub>🔒 most repositories are private due to NDA</sub></samp></p>
+
+<h3><samp>🚀 Featured Project</samp></h3>
+
+<p>
+  <a href="https://vertigpt.antoney.com/"><b>VertiGPT — Verifiable Document QA</b></a><br>
+  <samp><sub>Agentic RAG for contracts, regulations and tender documents — hybrid vector + full-text retrieval on pgvector,<br>multi-round relevance grading and query rewriting, and a citation judge that checks every sentence against its sources before it is shown.</sub></samp>
+</p>
+<p>
+  <a href="https://vertigpt.antoney.com/"><img src="https://img.shields.io/badge/-Live%20Demo-0A0E14?style=for-the-badge&logo=rocket&logoColor=2AA8B0" alt="Live Demo"></a>
+  <img src="https://img.shields.io/badge/-FastAPI%20%C2%B7%20React%20%C2%B7%20pgvector%20%C2%B7%20Azure%20OpenAI-0A0E14?style=for-the-badge&logoColor=2AA8B0" alt="Stack">
+</p>
 
 <h3><samp>🤖 AI / ML</samp></h3>
 
